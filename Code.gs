@@ -144,13 +144,12 @@ function briefkasten(fehler) {
   if (!org) { org = buffer('{ account { organizations { id } } }').data.account.organizations[0].id; speicher.setProperty('BUFFER_ORG', org); }
 
   const TEIL = { v: 'postTemplates(first: 100, input: $v) { edges { node { id title body } } }',
-    k: 'engagementInboxByChannelIds(first: 60, input: $k) { edges { node { id serviceType text publishedAt publicUrl status parentId isOwnEngagement author { name username } ... on Comment { postId isDeleted isHidden } } } }',
-    c: 'channels(input: $c) { service engagement { engagementType isEnabled replying { supportsReplying } } }' };
+    k: 'engagementInboxByChannelIds(first: 60, input: $k) { edges { node { id serviceType text publishedAt publicUrl status parentId isOwnEngagement author { name username } ... on Comment { postId isDeleted isHidden } } } }' };
   const v = { organizationId: org, filter: { visibility: 'private' } };
   let a;
   try {
-    a = buffer(`query($v: PostTemplatesInput!, $k: EngagementInboxByChannelIdsInput!, $c: ChannelsInput!) { ${TEIL.v} ${TEIL.k} ${TEIL.c} }`,
-      { v, k: { organizationId: org, engagementType: 'comment' }, c: { organizationId: org } });
+    a = buffer(`query($v: PostTemplatesInput!, $k: EngagementInboxByChannelIdsInput!) { ${TEIL.v} ${TEIL.k} }`,
+      { v, k: { organizationId: org, engagementType: 'comment' } });
     if (a.meldung) fehler.push('Buffer: ' + a.meldung.slice(0, 200));
   } catch (e) { // Kommentare gehen nicht: Briefkasten trotzdem füllen, damit der Grund auf der Seite steht
     fehler.push(e.message);
@@ -200,11 +199,19 @@ function briefkasten(fehler) {
   });
   if (!a.data.engagementInboxByChannelIds) kommentare.push(...(alt.kommentare || []).filter(x => x.app !== 'YouTube'));
   kommentare.sort((x, y) => (y.zeit || '') < (x.zeit || '') ? -1 : 1);
-  const geht = { YouTube: true };
-  (a.data.channels || []).forEach(c => { if (NAME[c.service]) { const e = (c.engagement || []).find(x => x.engagementType === 'comment'); geht[NAME[c.service]] = !!(e && e.isEnabled && e.replying.supportsReplying); } });
+  // Einmal am Tag nachsehen, für welche Apps Buffer Kommentare hergibt
+  let geht = {}; try { geht = JSON.parse(speicher.getProperty('BUFFER_GEHT')) || {}; } catch (e) { /* noch leer */ }
+  if (!(Date.now() - geht.zeit < 864e5)) {
+    try {
+      const k = buffer('query($i: ConfigurationInput!) { configuration(input: $i) { channels { service engagement { engagementType isEnabled replying { supportsReplying } } } } }', { i: { organizationId: org } }).data.configuration.channels;
+      geht = { zeit: Date.now(), apps: { YouTube: true } };
+      k.forEach(c => { if (NAME[c.service]) { const e = c.engagement.find(x => x.engagementType === 'comment'); geht.apps[NAME[c.service]] = !!(e && e.isEnabled && e.replying.supportsReplying); } });
+      speicher.setProperty('BUFFER_GEHT', JSON.stringify(geht));
+    } catch (e) { fehler.push('Kontoprüfung: ' + e.message); }
+  }
 
   // 3. Hineinlegen, aber nur bei Änderungen oder alle drei Stunden (spart Buffer-Aufrufe)
-  const neu = { geht: a.data.channels ? geht : alt.geht || geht, youtube: yt.videos ? yt : alt.youtube, post, fehler: fehler.map(x => String(x).slice(0, 300)), kommentare };
+  const neu = { geht: geht.apps || { YouTube: true }, youtube: yt.videos ? yt : alt.youtube, post, fehler: fehler.map(x => String(x).slice(0, 300)), kommentare };
   const ohne = Object.assign({}, alt); delete ohne.stand;
   if (kasten && JSON.stringify(ohne) === JSON.stringify(neu) && Date.now() - new Date(alt.stand) < 105e5) return;
   let n = 60;
