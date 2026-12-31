@@ -1,18 +1,66 @@
 [
  {
-  "id": "01-kurz3",
-  "wann": "2026-12-30T18:30:00+01:00",
-  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b31548999ac07dd4d3de3c2",
-  "groesse": 24677289,
-  "titel": "Warum baut man hier keine Brücke?",
-  "text": "Schiffe, Wind, Zugvögel: Darum bekommt der Fehmarnbelt einen Tunnel und keine Brücke. Die ganze Geschichte siehst du im langen Video.\n#Fehmarnbelt #Brücke #Wissen"
- },
- {
   "id": "01-kurz1",
   "wann": "2026-12-31T18:30:00+01:00",
   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b31548831d7481c3e975d3b",
   "groesse": 29378965,
   "titel": "Das hier wiegt 73.000 Tonnen und schwimmt",
   "text": "Wie bekommt man so einen Betonklotz auf den Grund der Ostsee? Ein Teil vom Fehmarnbelttunnel in gut einer Minute. Die ganze Geschichte siehst du im langen Video.\n#Fehmarnbelttunnel #Baustelle #Technik"
+ },
+ {
+  "id": "02-lang",
+  "wann": "2027-01-01T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a44235c3e8495655910f",
+  "groesse": 75661891,
+  "titel": "Warum dieser Bahnhof 14,5 Milliarden kostet",
+  "text": "Stuttgart 21 sollte 2019 fertig sein und rund 4,5 Milliarden Euro kosten. Heute rechnet die Bahn mit 14,5 Milliarden und Dezember 2031. In diesem Video siehst du in 3D, was hier gebaut wird: ein Dach aus 28 riesigen Kelchen, Tunnel durch einen Berg, der nicht nass werden darf, und ein Bahnhof ohne Ampeln.\n\nWelche Baustelle schauen wir uns als Nächstes an? Schreib sie in die Kommentare!\n\nKapitel:\n0:00 Ein Dach auf 28 Kelchen\n0:14 Wo sind wir?\n0:24 Warum umbauen?\n0:48 Kritik und Abstimmung\n1:04 Das Dach aus Kelchen\n1:44 56 Kilometer Tunnel\n1:57 Der Berg, der wächst\n2:27 Bahnhof ohne Ampeln\n2:46 Die Sache mit den Kabeln\n3:13 Was kostet das?\n3:32 Wann ist es fertig?\n3:45 Was bringt dir das?\n\nQuellen:\nDeutsche Bahn, Zeitplan und Kosten: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Stuttgart-21-Deutsche-Bahn-stellt-Inbetriebnahmeplan-neu-auf--13956556\nBahnprojekt Stuttgart–Ulm: https://www.bahnprojekt-stuttgart-ulm.de/projekt/was-wir-bauen/stuttgart-21\nKabel, Bericht nach SWR-Recherche: https://www.tagesspiegel.de/wirtschaft/eroffnung-erst-2031-bei-stuttgart-21-wurden-offenbar-mehr-als-tausend-kilometer-kabel-falsch-verlegt-15698125.html\nAnhydrit: https://www.ingenieur.de/technik/fachbereiche/bau/stuttgart-21-deshalb-ist-deutschlands-groesstes-bahnprojekt-so-kompliziert/\nVolksabstimmung: https://www.lpb-bw.de/volksabstimmung-stuttgart21\nStuttgart Rosenstein: https://rosenstein-stuttgart.de/en/projekt/das-gebiet-heute\nKarte: Natural Earth (gemeinfrei)\n\nDie Animationen sind vereinfacht und nicht maßstäblich. Stand der Zahlen: Dezember 2026. Die Sprecherstimme ist computergeneriert.\n\n#Stuttgart21 #Baustelle #DeutscheBahn"
+ },
+ {
+  "id": "02-kurz1",
+  "wann": "2027-01-02T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a443d4a4df948b051ee6",
+  "groesse": 30277630,
+  "titel": "Dieses Dach steht auf 28 Kelchen",
+  "text": "Jeder ist bis zu 12 Meter hoch und braucht bis zu 350 Tonnen Stahl. So baut man das Dach von Stuttgart 21. Die ganze Geschichte siehst du im langen Video.\n#Stuttgart21 #Baustelle #Architektur"
+ },
+ {
+  "id": "02-kurz2",
+  "wann": "2027-01-03T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a4432a84d7a271206aea",
+  "groesse": 48587090,
+  "titel": "Warum dreht man einen ganzen Bahnhof?",
+  "text": "16 Gleise enden hier, bald fahren die Züge auf 8 Gleisen einfach durch. Warum Stuttgart seinen Bahnhof um 90 Grad dreht. Die ganze Geschichte siehst du im langen Video.\n#Stuttgart21 #Bahnhof #Wissen"
+ },
+ {
+  "id": "02-kurz3",
+  "wann": "2027-01-04T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a443a48f01aa3e22296d",
+  "groesse": 23142755,
+  "titel": "1.000 Kilometer Kabel falsch verlegt?",
+  "text": "Das berichtet der SWR über Stuttgart 21. Wozu man so viele Kabel braucht und was schiefgelaufen sein soll. Die ganze Geschichte siehst du im langen Video.\n#Stuttgart21 #DeutscheBahn #Baustelle"
+ },
+ {
+  "id": "02-kurz4",
+  "wann": "2027-01-05T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a444e91b07b2f630ba57",
+  "groesse": 22232444,
+  "titel": "Warum kostet das 14,5 Milliarden?",
+  "text": "2009 waren für Stuttgart 21 rund 4,5 Milliarden Euro eingeplant. Warum es heute mehr als dreimal so viel ist. Die ganze Geschichte siehst du im langen Video.\n#Stuttgart21 #Geld #Baustelle"
+ },
+ {
+  "id": "02-kurz5",
+  "wann": "2027-01-06T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a444c0386f9d13306e7d",
+  "groesse": 28297281,
+  "titel": "Dieser Berg darf nicht nass werden",
+  "text": "Unter Stuttgart liegt ein Gestein, das mit Wasser wächst. Wie man trotzdem einen Tunnel hindurchbaut. Die ganze Geschichte siehst du im langen Video.\n#Stuttgart21 #Tunnelbau #Wissen"
+ },
+ {
+  "id": "02-kurz6",
+  "wann": "2027-01-07T18:30:00+01:00",
+  "video": "https://buffer-media-uploads.s3.amazonaws.com/6b31536dbd49fedec06d68de/6b35a444c0386f9d13306e7f",
+  "groesse": 23569351,
+  "titel": "Ein Bahnhof ohne Ampeln",
+  "text": "In Stuttgart sollen Züge ihre Befehle per Funk bekommen. Warum dann mehr Züge fahren können und wo der Haken ist. Die ganze Geschichte siehst du im langen Video.\n#Stuttgart21 #Züge #Technik"
  }
 ]
